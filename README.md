@@ -1,3 +1,4 @@
+<img width="1202" height="832" alt="warehouse_pathfinder_python" src="https://github.com/user-attachments/assets/40be00d1-f90b-4eda-82cd-8cce06b04fdf" />
 # 🏭 Smart Factory AGV Pathfinding Visualizer
 
 ## 🌐 Overview
